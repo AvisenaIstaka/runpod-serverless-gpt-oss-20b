@@ -1,0 +1,11 @@
+# Core
+vllm==0.3.3
+runpod==1.7.0
+
+# HF ecosystem (dibutuhin vLLM + OSS models)
+transformers==4.39.3
+accelerate==0.28.0
+sentencepiece==0.2.0
+
+# Utils
+numpy>=1.24

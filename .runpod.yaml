@@ -1,0 +1,3 @@
+handler: handler.py
+gpu: true
+gpu_count: 1
